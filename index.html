@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Quote Generator — CodeAlpha</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="top-bar">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Daily Quotes</span>
+      </div>
+      <div class="filter-pills" role="tablist" aria-label="Quote category">
+        <button class="pill is-active" data-category="all" type="button">All</button>
+        <button class="pill" data-category="Motivation" type="button">Motivation</button>
+        <button class="pill" data-category="Technology" type="button">Technology</button>
+        <button class="pill" data-category="Wisdom" type="button">Wisdom</button>
+      </div>
+    </header>
+
+    <section class="quote-card" aria-live="polite">
+      <div class="quote-meta">
+        <span id="quoteCategory" class="category-tag">Motivation</span>
+        <button id="favBtn" class="icon-action" type="button" aria-label="Save to favorites" title="Save to favorites">
+          ♡
+        </button>
+      </div>
+
+      <div class="quote-mark" aria-hidden="true">“</div>
+      <blockquote id="quoteText" class="quote-text"></blockquote>
+      <p id="quoteAuthor" class="quote-author"></p>
+
+      <div class="card-actions">
+        <button id="copyBtn" class="btn btn-subtle" type="button">
+          Copy Quote
+        </button>
+        <button id="newQuoteBtn" class="btn btn-primary" type="button">
+          New Quote
+        </button>
+      </div>
+    </section>
+
+    <section class="favorites-section">
+      <div class="favorites-header">
+        <h2>Saved Favorites (<span id="favCount">0</span>)</h2>
+        <button id="toggleFavsBtn" class="link-btn" type="button">Show</button>
+      </div>
+      <ul id="favoritesList" class="favorites-list hidden"></ul>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
